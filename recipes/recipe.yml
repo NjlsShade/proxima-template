@@ -24,9 +24,7 @@ modules:
         - https://raw.githubusercontent.com/terrapkg/subatomic-repos/main/terra.repo
 #      nonfree: rpmfusion
       copr:
-        - lionheartp/Hyprland
         - ilyaz/LACT
-        - scottames/ghostty
         - che/nerd-fonts
     install:
       packages:
@@ -35,20 +33,20 @@ modules:
         - noctalia-git
         - noctalia-greeter
         # Hyprland
-        - hyprland
-        - hyprpaper # Wallpaper
-        - hyprlock # Lockscreen
-        - hyprpolkitagent # Evevation Manager
-        - waybar
-        - xdg-desktop-portal-hyprland
-        - cliphist
-        - grim # Screenshot
-        - slurp # Screen selection tool (used for grim)
-        - rofi
-        - hyprland-guiutils
+#        - hyprland
+#        - hyprpaper # Wallpaper
+#        - hyprlock # Lockscreen
+#        - hyprpolkitagent # Evevation Manager
+#        - waybar
+#        - xdg-desktop-portal-hyprland
+#        - cliphist
+#        - grim # Screenshot
+#        - slurp # Screen selection tool (used for grim)
+#        - rofi
+#        - hyprland-guiutils
         # System
         - nwg-look
-        - hyprqt6engine
+#        - hyprqt6engine
         - lact
         - ghostty
         - nerd-fonts
@@ -63,7 +61,7 @@ modules:
         - nemo-terminal
         # Login Manager
         - greetd
-        - greetd-tuigreet
+#        - greetd-tuigreet
         - libappindicator-gtk3
         - virt-manager
         # Wayland
