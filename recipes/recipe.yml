@@ -24,6 +24,7 @@ modules:
         - https://raw.githubusercontent.com/terrapkg/subatomic-repos/main/terra.repo
 #      nonfree: rpmfusion
       copr:
+        - lionheartp/Hyprland
         - ilyaz/LACT
         - che/nerd-fonts
     install:
