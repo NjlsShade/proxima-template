@@ -33,6 +33,7 @@ modules:
         - umbriel-nightly
         - noctalia-git
         - noctalia-greeter
+        - luciole
         # Hyprland
 #        - hyprland
 #        - hyprpaper # Wallpaper
